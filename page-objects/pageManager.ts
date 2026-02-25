@@ -1,0 +1,31 @@
+import {Page, expect} from "@playwright/test";
+import { NavigationPage } from "../page-objects/navigationPage";
+import { FormLayoutsPage } from "../page-objects/formLayoutsPage";
+import { DatepickerPage } from "../page-objects/datepickerPage";
+import { HelperBase } from "./helperBase";
+
+export class PageManager extends HelperBase {
+
+    private readonly navigationPage: NavigationPage
+    private readonly formLayoutsPage: FormLayoutsPage
+    private readonly datepickerPage: DatepickerPage
+
+    constructor(page: Page) {
+        super(page)
+        this.navigationPage = new NavigationPage(page)
+        this.formLayoutsPage = new FormLayoutsPage(page)
+        this.datepickerPage = new DatepickerPage(page)
+    }
+
+    navigateTo() {
+        return this.navigationPage
+    }
+
+    onFormLayoutsPage() {
+        return this.formLayoutsPage
+    }
+
+    onDatepickerPage() {
+        return this.datepickerPage
+    }
+}
