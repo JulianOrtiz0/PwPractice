@@ -2,7 +2,7 @@ import {test, expect} from '@playwright/test'
 
 
 test.beforeEach(async ({page}) => {
-    await page.goto('http://uitestingplayground.com/ajax')
+    await page.goto(process.env.AJAX_URL)
     await page.getByRole('button', { name: 'Button Triggering AJAX Request' }).click();
 })
 

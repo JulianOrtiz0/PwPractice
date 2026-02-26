@@ -1,0 +1,8 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="7.672797">
+<testsuite name="tests/usePageObject.spec.ts" timestamp="2026-02-26T03:50:33.471Z" hostname="PageObjectsFullScreen" tests="2" failures="0" skipped="0" time="6.654" errors="0">
+<testcase name="navigate to form page" classname="tests/usePageObject.spec.ts" time="3.036">
+</testcase>
+<testcase name="Parametrized methods" classname="tests/usePageObject.spec.ts" time="3.618">
+</testcase>
+</testsuite>
+</testsuites>
