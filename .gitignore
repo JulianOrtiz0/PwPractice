@@ -49,3 +49,7 @@ node_modules/
 /playwright/.cache/
 /playwright/.auth/
 .env
+
+/test-reports/
+/allure-report/
+/allure-results/
